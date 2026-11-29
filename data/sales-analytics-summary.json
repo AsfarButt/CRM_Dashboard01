@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14248.0,
-  "L_total_revenue": 11539.0,
-  "total_sales": 2169,
-  "L_total_sales": 1737,
-  "total_supplycost": 940.2099999999999,
-  "L_total_supplycost": 1540.7800000000002,
-  "total_profit": 13307.79,
-  "L_total_profit": 9998.22,
-  "revenue_scale": 23.48,
-  "sales_scale": 24.87,
-  "supplycost_scale": -38.98,
-  "profit_scale": 33.1,
+  "total_revenue": 14361.0,
+  "L_total_revenue": 11552.0,
+  "total_sales": 2182,
+  "L_total_sales": 1742,
+  "total_supplycost": 976.53,
+  "L_total_supplycost": 1600.77,
+  "total_profit": 13384.47,
+  "L_total_profit": 9951.23,
+  "revenue_scale": 24.32,
+  "sales_scale": 25.26,
+  "supplycost_scale": -39.0,
+  "profit_scale": 34.5,
   "branch_revenue_details": {
-    "Downtown_revenue": 5469.25,
+    "Downtown_revenue": 5525.25,
     "Downtown_supplycost": 246.85999999999999,
-    "Riverside_revenue": 4282.0,
-    "Riverside_supplycost": 407.7,
-    "Uptown_revenue": 4496.75,
+    "Riverside_revenue": 4298.5,
+    "Riverside_supplycost": 444.02,
+    "Uptown_revenue": 4537.25,
     "Uptown_supplycost": 285.65
   },
   "daily_revenue": [
-    {
-      "date": "2025-10-29",
-      "revenue": {
-        "Downtown": 184.5,
-        "Riverside": 82.0,
-        "Uptown": 114.0
-      }
-    },
     {
       "date": "2025-10-30",
       "revenue": {
@@ -259,6 +251,14 @@
         "Riverside": 128.75,
         "Uptown": 118.75
       }
+    },
+    {
+      "date": "2025-11-28",
+      "revenue": {
+        "Downtown": 240.5,
+        "Riverside": 98.5,
+        "Uptown": 154.5
+      }
     }
   ],
   "this_month_supply_order": [
@@ -331,6 +331,23 @@
       ]
     },
     {
+      "material": "Lids",
+      "cost": 36.32,
+      "quantity": 908.0,
+      "unit": "count",
+      "delivery_date": "2025-11-28",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-007",
+          "supplier": "EcoPack Solutions",
+          "cost": 36.32,
+          "quantity": 908.0,
+          "unit": "count",
+          "delivery_date": "2025-11-28"
+        }
+      ]
+    },
+    {
       "material": "Oat Milk",
       "cost": 97.6,
       "quantity": 40.0,
@@ -399,5 +416,5 @@
       ]
     }
   ],
-  "generated_at": "2026-11-28T23:17:00.557203+00:00"
+  "generated_at": "2026-11-29T05:19:40.540804+00:00"
 }

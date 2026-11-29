@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 37515.25
+        "revenue": 37744.5
       }
     ],
     "best_sellers": {
       "name": [
+        "Chai Latte",
         "Cappuccino",
-        "Espresso",
-        "Mocha"
+        "Espresso"
       ],
       "qty": [
-        32,
-        30,
-        30
+        33,
+        31,
+        31
       ],
       "scale": [
-        23.08,
-        3.45,
-        15.38
+        37.5,
+        10.71,
+        10.71
       ]
     },
     "snapshot_data": {
-      "today_revenue": 240.5,
-      "today_sales": 30,
-      "items_sold": 55,
-      "avg_order_value": 8.02,
-      "todays_revenue_scale": 25.92,
-      "today_sales_scale": -3.23,
-      "items_sold_scale": 25.0,
-      "avg_order_value_scale": 30.19
+      "today_revenue": 229.25,
+      "today_sales": 33,
+      "items_sold": 54,
+      "avg_order_value": 6.95,
+      "todays_revenue_scale": -4.68,
+      "today_sales_scale": 10.0,
+      "items_sold_scale": -1.82,
+      "avg_order_value_scale": -13.34
     },
     "monthly_revenue": [
       {
@@ -86,9 +86,9 @@
       {
         "month": 11,
         "year": 2026,
-        "revenue": 5283.5,
+        "revenue": 5512.75,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
@@ -96,35 +96,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31107.75
+        "revenue": 31281.0
       }
     ],
     "best_sellers": {
       "name": [
         "Cold Brew",
-        "Americano",
-        "Cappuccino"
+        "Cappuccino",
+        "Chai Latte"
       ],
       "qty": [
-        25,
-        24,
-        24
+        29,
+        26,
+        21
       ],
       "scale": [
-        0.0,
-        20.0,
-        -14.29
+        11.54,
+        -3.7,
+        -4.55
       ]
     },
     "snapshot_data": {
-      "today_revenue": 154.5,
-      "today_sales": 23,
-      "items_sold": 36,
-      "avg_order_value": 6.72,
-      "todays_revenue_scale": 30.11,
-      "today_sales_scale": 15.0,
-      "items_sold_scale": 28.57,
-      "avg_order_value_scale": 13.13
+      "today_revenue": 173.25,
+      "today_sales": 31,
+      "items_sold": 40,
+      "avg_order_value": 5.59,
+      "todays_revenue_scale": 12.14,
+      "today_sales_scale": 34.78,
+      "items_sold_scale": 11.11,
+      "avg_order_value_scale": -16.82
     },
     "monthly_revenue": [
       {
@@ -179,9 +179,9 @@
       {
         "month": 11,
         "year": 2026,
-        "revenue": 4307.5,
+        "revenue": 4480.75,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
@@ -189,35 +189,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 26564.25
+        "revenue": 26723.5
       }
     ],
     "best_sellers": {
       "name": [
-        "Chai Latte",
         "Cold Brew",
-        "Flat White"
+        "Flat White",
+        "Iced Latte"
       ],
       "qty": [
         23,
-        22,
-        22
+        21,
+        21
       ],
       "scale": [
-        91.67,
-        -15.38,
-        37.5
+        -4.17,
+        10.53,
+        23.53
       ]
     },
     "snapshot_data": {
-      "today_revenue": 98.5,
-      "today_sales": 17,
-      "items_sold": 23,
-      "avg_order_value": 5.79,
-      "todays_revenue_scale": -23.5,
-      "today_sales_scale": -10.53,
-      "items_sold_scale": -20.69,
-      "avg_order_value_scale": -14.6
+      "today_revenue": 159.25,
+      "today_sales": 23,
+      "items_sold": 36,
+      "avg_order_value": 6.92,
+      "todays_revenue_scale": 61.68,
+      "today_sales_scale": 35.29,
+      "items_sold_scale": 56.52,
+      "avg_order_value_scale": 19.52
     },
     "monthly_revenue": [
       {
@@ -272,12 +272,12 @@
       {
         "month": 11,
         "year": 2026,
-        "revenue": 4052.75,
+        "revenue": 4212.0,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-11-28T23:16:59.825564+00:00"
+  "generated_at": "2026-11-29T05:19:39.841661+00:00"
 }
