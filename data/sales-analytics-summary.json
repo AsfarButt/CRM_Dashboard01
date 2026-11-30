@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14361.0,
-  "L_total_revenue": 11552.0,
-  "total_sales": 2182,
-  "L_total_sales": 1742,
-  "total_supplycost": 976.53,
-  "L_total_supplycost": 1600.77,
-  "total_profit": 13384.47,
-  "L_total_profit": 9951.23,
-  "revenue_scale": 24.32,
-  "sales_scale": 25.26,
-  "supplycost_scale": -39.0,
-  "profit_scale": 34.5,
+  "total_revenue": 14584.5,
+  "L_total_revenue": 11528.5,
+  "total_sales": 2212,
+  "L_total_sales": 1741,
+  "total_supplycost": 877.71,
+  "L_total_supplycost": 989.9800000000001,
+  "total_profit": 13706.79,
+  "L_total_profit": 10538.52,
+  "revenue_scale": 26.51,
+  "sales_scale": 27.05,
+  "supplycost_scale": -11.34,
+  "profit_scale": 30.06,
   "branch_revenue_details": {
-    "Downtown_revenue": 5525.25,
-    "Downtown_supplycost": 246.85999999999999,
-    "Riverside_revenue": 4298.5,
-    "Riverside_supplycost": 444.02,
-    "Uptown_revenue": 4537.25,
+    "Downtown_revenue": 5675.25,
+    "Downtown_supplycost": 87.86,
+    "Riverside_revenue": 4338.5,
+    "Riverside_supplycost": 504.2,
+    "Uptown_revenue": 4570.75,
     "Uptown_supplycost": 285.65
   },
   "daily_revenue": [
-    {
-      "date": "2025-10-30",
-      "revenue": {
-        "Downtown": 79.25,
-        "Riverside": 119.25,
-        "Uptown": 139.75
-      }
-    },
     {
       "date": "2025-10-31",
       "revenue": {
@@ -259,6 +251,14 @@
         "Riverside": 98.5,
         "Uptown": 154.5
       }
+    },
+    {
+      "date": "2025-11-29",
+      "revenue": {
+        "Downtown": 229.25,
+        "Riverside": 159.25,
+        "Uptown": 173.25
+      }
     }
   ],
   "this_month_supply_order": [
@@ -348,40 +348,6 @@
       ]
     },
     {
-      "material": "Oat Milk",
-      "cost": 97.6,
-      "quantity": 40.0,
-      "unit": "L",
-      "delivery_date": "2025-10-30",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-004",
-          "supplier": "Meadowbrook Farms",
-          "cost": 97.6,
-          "quantity": 40.0,
-          "unit": "L",
-          "delivery_date": "2025-10-30"
-        }
-      ]
-    },
-    {
-      "material": "Paper Cups (12oz)",
-      "cost": 61.4,
-      "quantity": 614.0,
-      "unit": "count",
-      "delivery_date": "2025-10-30",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-008",
-          "supplier": "Standard Supply Co.",
-          "cost": 61.4,
-          "quantity": 614.0,
-          "unit": "count",
-          "delivery_date": "2025-10-30"
-        }
-      ]
-    },
-    {
       "material": "Paper Cups (16oz)",
       "cost": 166.92,
       "quantity": 1391.0,
@@ -399,9 +365,26 @@
       ]
     },
     {
+      "material": "Sugar",
+      "cost": 15.72,
+      "quantity": 12.0,
+      "unit": "kg",
+      "delivery_date": "2025-11-29",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-005",
+          "supplier": "Golden Wheat Milling",
+          "cost": 15.72,
+          "quantity": 12.0,
+          "unit": "kg",
+          "delivery_date": "2025-11-29"
+        }
+      ]
+    },
+    {
       "material": "Whole Milk",
-      "cost": 30.25,
-      "quantity": 25.0,
+      "cost": 74.71000000000001,
+      "quantity": 63.0,
       "unit": "L",
       "delivery_date": "2025-10-31",
       "suppliers": [
@@ -412,9 +395,17 @@
           "quantity": 25.0,
           "unit": "L",
           "delivery_date": "2025-10-31"
+        },
+        {
+          "supplier_id": "SUP-004",
+          "supplier": "Meadowbrook Farms",
+          "cost": 44.46,
+          "quantity": 38.0,
+          "unit": "L",
+          "delivery_date": "2025-11-29"
         }
       ]
     }
   ],
-  "generated_at": "2026-11-29T23:39:11.235011+00:00"
+  "generated_at": "2026-11-30T05:54:21.305235+00:00"
 }
