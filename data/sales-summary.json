@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 37980.0
+        "revenue": 38146.0
       }
     ],
     "best_sellers": {
       "name": [
-        "Chai Latte",
+        "Americano",
         "Cappuccino",
-        "Americano"
+        "Chai Latte"
       ],
       "qty": [
-        36,
+        37,
         34,
-        33
+        32
       ],
       "scale": [
-        44.0,
-        21.43,
-        26.92
+        60.87,
+        17.24,
+        18.52
       ]
     },
     "snapshot_data": {
-      "today_revenue": 235.5,
-      "today_sales": 36,
-      "items_sold": 56,
-      "avg_order_value": 6.54,
-      "todays_revenue_scale": 2.73,
-      "today_sales_scale": 9.09,
-      "items_sold_scale": 3.7,
-      "avg_order_value_scale": -5.9
+      "today_revenue": 166.0,
+      "today_sales": 25,
+      "items_sold": 39,
+      "avg_order_value": 6.64,
+      "todays_revenue_scale": -29.51,
+      "today_sales_scale": -30.56,
+      "items_sold_scale": -30.36,
+      "avg_order_value_scale": 1.53
     },
     "monthly_revenue": [
       {
@@ -87,8 +87,15 @@
         "month": 11,
         "year": 2026,
         "revenue": 5748.25,
+        "current_month": false,
+        "day": false
+      },
+      {
+        "month": 12,
+        "year": 2026,
+        "revenue": 166.0,
         "current_month": true,
-        "day": 30
+        "day": 1
       }
     ]
   },
@@ -96,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31454.0
+        "revenue": 31547.75
       }
     ],
     "best_sellers": {
       "name": [
         "Cappuccino",
         "Cold Brew",
-        "Hot Chocolate"
+        "Americano"
       ],
       "qty": [
-        30,
-        30,
-        21
+        28,
+        25,
+        24
       ],
       "scale": [
-        20.0,
-        7.14,
-        10.53
+        7.69,
+        -16.67,
+        4.35
       ]
     },
     "snapshot_data": {
-      "today_revenue": 173.0,
-      "today_sales": 28,
-      "items_sold": 41,
-      "avg_order_value": 6.18,
-      "todays_revenue_scale": -0.14,
-      "today_sales_scale": -9.68,
-      "items_sold_scale": 2.5,
-      "avg_order_value_scale": 10.55
+      "today_revenue": 93.75,
+      "today_sales": 19,
+      "items_sold": 23,
+      "avg_order_value": 4.93,
+      "todays_revenue_scale": -45.81,
+      "today_sales_scale": -32.14,
+      "items_sold_scale": -43.9,
+      "avg_order_value_scale": -20.23
     },
     "monthly_revenue": [
       {
@@ -180,8 +187,15 @@
         "month": 11,
         "year": 2026,
         "revenue": 4653.75,
+        "current_month": false,
+        "day": false
+      },
+      {
+        "month": 12,
+        "year": 2026,
+        "revenue": 93.75,
         "current_month": true,
-        "day": 30
+        "day": 1
       }
     ]
   },
@@ -189,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 26880.25
+        "revenue": 27018.75
       }
     ],
     "best_sellers": {
       "name": [
         "Flat White",
         "Espresso",
-        "Cappuccino"
+        "Iced Latte"
       ],
       "qty": [
-        26,
-        23,
+        28,
+        27,
         21
       ],
       "scale": [
-        73.33,
-        109.09,
-        31.25
+        115.38,
+        125.0,
+        16.67
       ]
     },
     "snapshot_data": {
-      "today_revenue": 156.75,
-      "today_sales": 23,
-      "items_sold": 34,
-      "avg_order_value": 6.82,
-      "todays_revenue_scale": -1.57,
-      "today_sales_scale": 0.0,
-      "items_sold_scale": -5.56,
-      "avg_order_value_scale": -1.45
+      "today_revenue": 138.5,
+      "today_sales": 19,
+      "items_sold": 33,
+      "avg_order_value": 7.29,
+      "todays_revenue_scale": -11.64,
+      "today_sales_scale": -17.39,
+      "items_sold_scale": -2.94,
+      "avg_order_value_scale": 6.89
     },
     "monthly_revenue": [
       {
@@ -273,11 +287,18 @@
         "month": 11,
         "year": 2026,
         "revenue": 4368.75,
+        "current_month": false,
+        "day": false
+      },
+      {
+        "month": 12,
+        "year": 2026,
+        "revenue": 138.5,
         "current_month": true,
-        "day": 30
+        "day": 1
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-11-30T18:12:18.307480+00:00"
+  "generated_at": "2026-12-01T13:58:03.778135+00:00"
 }

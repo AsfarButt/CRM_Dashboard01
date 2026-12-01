@@ -1,41 +1,25 @@
 {
-  "total_revenue": 14584.5,
-  "L_total_revenue": 11528.5,
-  "total_sales": 2212,
-  "L_total_sales": 1741,
-  "total_supplycost": 877.71,
-  "L_total_supplycost": 989.9800000000001,
-  "total_profit": 13706.79,
-  "L_total_profit": 10538.52,
-  "revenue_scale": 26.51,
-  "sales_scale": 27.05,
-  "supplycost_scale": -11.34,
-  "profit_scale": 30.06,
+  "total_revenue": 14175.25,
+  "L_total_revenue": 11859.25,
+  "total_sales": 2155,
+  "L_total_sales": 1798,
+  "total_supplycost": 1184.8400000000001,
+  "L_total_supplycost": 1179.23,
+  "total_profit": 12990.41,
+  "L_total_profit": 10680.02,
+  "revenue_scale": 19.53,
+  "sales_scale": 19.86,
+  "supplycost_scale": 0.48,
+  "profit_scale": 21.63,
   "branch_revenue_details": {
-    "Downtown_revenue": 5675.25,
-    "Downtown_supplycost": 87.86,
-    "Riverside_revenue": 4338.5,
+    "Downtown_revenue": 5508.75,
+    "Downtown_supplycost": 425.24,
+    "Riverside_revenue": 4222.5,
     "Riverside_supplycost": 504.2,
-    "Uptown_revenue": 4570.75,
-    "Uptown_supplycost": 285.65
+    "Uptown_revenue": 4444.0,
+    "Uptown_supplycost": 255.39999999999998
   },
   "daily_revenue": [
-    {
-      "date": "2025-10-31",
-      "revenue": {
-        "Downtown": 162.5,
-        "Riverside": 126.5,
-        "Uptown": 90.0
-      }
-    },
-    {
-      "date": "2025-11-01",
-      "revenue": {
-        "Downtown": 239.5,
-        "Riverside": 146.25,
-        "Uptown": 209.75
-      }
-    },
     {
       "date": "2025-11-02",
       "revenue": {
@@ -259,6 +243,14 @@
         "Riverside": 159.25,
         "Uptown": 173.25
       }
+    },
+    {
+      "date": "2025-11-30",
+      "revenue": {
+        "Downtown": 235.5,
+        "Riverside": 156.75,
+        "Uptown": 173.0
+      }
     }
   ],
   "this_month_supply_order": [
@@ -298,11 +290,19 @@
     },
     {
       "material": "Coffee Beans (Arabica)",
-      "cost": 407.7,
-      "quantity": 30.0,
+      "cost": 685.0799999999999,
+      "quantity": 53.0,
       "unit": "kg",
       "delivery_date": "2025-11-19",
       "suppliers": [
+        {
+          "supplier_id": "SUP-001",
+          "supplier": "Highland Coffee Roasters",
+          "cost": 277.38,
+          "quantity": 23.0,
+          "unit": "kg",
+          "delivery_date": "2025-11-30"
+        },
         {
           "supplier_id": "SUP-002",
           "supplier": "Bean Traders Co.",
@@ -348,6 +348,23 @@
       ]
     },
     {
+      "material": "Oat Milk",
+      "cost": 60.0,
+      "quantity": 30.0,
+      "unit": "L",
+      "delivery_date": "2025-11-30",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-003",
+          "supplier": "Fresh Valley Dairy",
+          "cost": 60.0,
+          "quantity": 30.0,
+          "unit": "L",
+          "delivery_date": "2025-11-30"
+        }
+      ]
+    },
+    {
       "material": "Paper Cups (16oz)",
       "cost": 166.92,
       "quantity": 1391.0,
@@ -383,19 +400,11 @@
     },
     {
       "material": "Whole Milk",
-      "cost": 74.71000000000001,
-      "quantity": 63.0,
+      "cost": 44.46,
+      "quantity": 38.0,
       "unit": "L",
-      "delivery_date": "2025-10-31",
+      "delivery_date": "2025-11-29",
       "suppliers": [
-        {
-          "supplier_id": "SUP-003",
-          "supplier": "Fresh Valley Dairy",
-          "cost": 30.25,
-          "quantity": 25.0,
-          "unit": "L",
-          "delivery_date": "2025-10-31"
-        },
         {
           "supplier_id": "SUP-004",
           "supplier": "Meadowbrook Farms",
@@ -407,5 +416,5 @@
       ]
     }
   ],
-  "generated_at": "2026-11-30T18:12:19.034071+00:00"
+  "generated_at": "2026-12-01T13:58:04.350989+00:00"
 }
