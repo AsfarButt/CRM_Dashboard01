@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 38328.0
+        "revenue": 38522.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Americano",
         "Cappuccino",
-        "Chai Latte"
+        "Hot Chocolate",
+        "Americano"
       ],
       "qty": [
         39,
-        34,
-        32
+        36,
+        34
       ],
       "scale": [
-        56.0,
-        25.93,
-        18.52
+        50.0,
+        28.57,
+        17.24
       ]
     },
     "snapshot_data": {
-      "today_revenue": 182.0,
+      "today_revenue": 194.25,
       "today_sales": 28,
-      "items_sold": 42,
-      "avg_order_value": 6.5,
-      "todays_revenue_scale": 9.64,
-      "today_sales_scale": 12.0,
-      "items_sold_scale": 7.69,
-      "avg_order_value_scale": -2.11
+      "items_sold": 46,
+      "avg_order_value": 6.94,
+      "todays_revenue_scale": 6.73,
+      "today_sales_scale": 0.0,
+      "items_sold_scale": 9.52,
+      "avg_order_value_scale": 6.77
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 348.0,
+        "revenue": 542.25,
         "current_month": true,
-        "day": 2
+        "day": 3
       }
     ]
   },
@@ -103,7 +103,7 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31721.5
+        "revenue": 31829.0
       }
     ],
     "best_sellers": {
@@ -113,25 +113,25 @@
         "Americano"
       ],
       "qty": [
-        29,
-        28,
-        23
+        26,
+        26,
+        24
       ],
       "scale": [
-        20.83,
-        -6.67,
-        -11.54
+        18.18,
+        -10.34,
+        -11.11
       ]
     },
     "snapshot_data": {
-      "today_revenue": 173.75,
-      "today_sales": 25,
-      "items_sold": 41,
-      "avg_order_value": 6.95,
-      "todays_revenue_scale": 85.33,
-      "today_sales_scale": 31.58,
-      "items_sold_scale": 78.26,
-      "avg_order_value_scale": 40.97
+      "today_revenue": 107.5,
+      "today_sales": 17,
+      "items_sold": 24,
+      "avg_order_value": 6.32,
+      "todays_revenue_scale": -38.13,
+      "today_sales_scale": -32.0,
+      "items_sold_scale": -41.46,
+      "avg_order_value_scale": -9.06
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 267.5,
+        "revenue": 375.0,
         "current_month": true,
-        "day": 2
+        "day": 3
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 27099.75
+        "revenue": 27252.5
       }
     ],
     "best_sellers": {
       "name": [
         "Flat White",
         "Espresso",
-        "Cold Brew"
+        "Americano"
       ],
       "qty": [
-        27,
-        26,
-        20
+        25,
+        22,
+        19
       ],
       "scale": [
-        80.0,
-        85.71,
-        -4.76
+        25.0,
+        29.41,
+        26.67
       ]
     },
     "snapshot_data": {
-      "today_revenue": 81.0,
-      "today_sales": 16,
-      "items_sold": 19,
-      "avg_order_value": 5.06,
-      "todays_revenue_scale": -41.52,
-      "today_sales_scale": -15.79,
-      "items_sold_scale": -42.42,
-      "avg_order_value_scale": -30.59
+      "today_revenue": 152.75,
+      "today_sales": 24,
+      "items_sold": 36,
+      "avg_order_value": 6.36,
+      "todays_revenue_scale": 88.58,
+      "today_sales_scale": 50.0,
+      "items_sold_scale": 89.47,
+      "avg_order_value_scale": 25.69
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 219.5,
+        "revenue": 372.25,
         "current_month": true,
-        "day": 2
+        "day": 3
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-02T14:50:14.554703+00:00"
+  "generated_at": "2026-12-03T19:16:41.847366+00:00"
 }

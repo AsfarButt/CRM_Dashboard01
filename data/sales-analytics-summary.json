@@ -1,33 +1,25 @@
 {
-  "total_revenue": 13994.5,
-  "L_total_revenue": 12100.5,
-  "total_sales": 2131,
-  "L_total_sales": 1828,
-  "total_supplycost": 1184.8400000000001,
-  "L_total_supplycost": 1094.3500000000001,
-  "total_profit": 12809.66,
-  "L_total_profit": 11006.15,
-  "revenue_scale": 15.65,
-  "sales_scale": 16.58,
-  "supplycost_scale": 8.27,
-  "profit_scale": 16.39,
+  "total_revenue": 13989.25,
+  "L_total_revenue": 12273.75,
+  "total_sales": 2137,
+  "L_total_sales": 1858,
+  "total_supplycost": 1122.2,
+  "L_total_supplycost": 803.86,
+  "total_profit": 12867.05,
+  "L_total_profit": 11469.89,
+  "revenue_scale": 13.98,
+  "sales_scale": 15.02,
+  "supplycost_scale": 39.6,
+  "profit_scale": 12.18,
   "branch_revenue_details": {
-    "Downtown_revenue": 5504.75,
-    "Downtown_supplycost": 425.24,
-    "Riverside_revenue": 4127.75,
+    "Downtown_revenue": 5552.0,
+    "Downtown_supplycost": 362.6,
+    "Riverside_revenue": 4047.25,
     "Riverside_supplycost": 504.2,
-    "Uptown_revenue": 4362.0,
+    "Uptown_revenue": 4390.0,
     "Uptown_supplycost": 255.39999999999998
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-03",
-      "revenue": {
-        "Downtown": 134.75,
-        "Riverside": 161.5,
-        "Uptown": 145.75
-      }
-    },
     {
       "date": "2025-11-04",
       "revenue": {
@@ -251,26 +243,17 @@
         "Riverside": 138.5,
         "Uptown": 93.75
       }
+    },
+    {
+      "date": "2025-12-02",
+      "revenue": {
+        "Downtown": 182.0,
+        "Riverside": 81.0,
+        "Uptown": 173.75
+      }
     }
   ],
   "this_month_supply_order": [
-    {
-      "material": "Caramel Syrup",
-      "cost": 62.64,
-      "quantity": 6.0,
-      "unit": "L",
-      "delivery_date": "2025-11-03",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-009",
-          "supplier": "Sweetline Flavors",
-          "cost": 62.64,
-          "quantity": 6.0,
-          "unit": "L",
-          "delivery_date": "2025-11-03"
-        }
-      ]
-    },
     {
       "material": "Chai Concentrate",
       "cost": 88.48,
@@ -416,5 +399,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-02T14:50:15.292650+00:00"
+  "generated_at": "2026-12-03T19:16:42.503646+00:00"
 }
