@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14015.25,
-  "L_total_revenue": 12250.5,
-  "total_sales": 2136,
-  "L_total_sales": 1850,
-  "total_supplycost": 1122.2,
+  "total_revenue": 14009.5,
+  "L_total_revenue": 12192.25,
+  "total_sales": 2135,
+  "L_total_sales": 1849,
+  "total_supplycost": 955.28,
   "L_total_supplycost": 866.5,
-  "total_profit": 12893.05,
-  "L_total_profit": 11384.0,
-  "revenue_scale": 14.41,
-  "sales_scale": 15.46,
-  "supplycost_scale": 29.51,
-  "profit_scale": 13.26,
+  "total_profit": 13054.22,
+  "L_total_profit": 11325.75,
+  "revenue_scale": 14.9,
+  "sales_scale": 15.47,
+  "supplycost_scale": 10.25,
+  "profit_scale": 15.26,
   "branch_revenue_details": {
-    "Downtown_revenue": 5660.75,
+    "Downtown_revenue": 5622.0,
     "Downtown_supplycost": 362.6,
-    "Riverside_revenue": 4071.25,
+    "Riverside_revenue": 4055.25,
     "Riverside_supplycost": 504.2,
-    "Uptown_revenue": 4283.25,
-    "Uptown_supplycost": 255.39999999999998
+    "Uptown_revenue": 4332.25,
+    "Uptown_supplycost": 88.48
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-05",
-      "revenue": {
-        "Downtown": 209.25,
-        "Riverside": 116.5,
-        "Uptown": 119.25
-      }
-    },
     {
       "date": "2025-11-06",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 152.75,
         "Uptown": 107.5
       }
+    },
+    {
+      "date": "2025-12-04",
+      "revenue": {
+        "Downtown": 170.5,
+        "Riverside": 100.5,
+        "Uptown": 168.25
+      }
     }
   ],
   "this_month_supply_order": [
@@ -348,23 +348,6 @@
       ]
     },
     {
-      "material": "Paper Cups (16oz)",
-      "cost": 166.92,
-      "quantity": 1391.0,
-      "unit": "count",
-      "delivery_date": "2025-11-05",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-008",
-          "supplier": "Standard Supply Co.",
-          "cost": 166.92,
-          "quantity": 1391.0,
-          "unit": "count",
-          "delivery_date": "2025-11-05"
-        }
-      ]
-    },
-    {
       "material": "Sugar",
       "cost": 15.72,
       "quantity": 12.0,
@@ -399,5 +382,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-04T12:42:35.164394+00:00"
+  "generated_at": "2026-12-05T00:33:45.245011+00:00"
 }

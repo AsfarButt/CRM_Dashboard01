@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 38692.75
+        "revenue": 38864.75
       }
     ],
     "best_sellers": {
       "name": [
-        "Cappuccino",
-        "Flat White",
-        "Hot Chocolate"
+        "Americano",
+        "Hot Chocolate",
+        "Flat White"
       ],
       "qty": [
-        34,
-        32,
-        31
+        35,
+        31,
+        30
       ],
       "scale": [
-        13.33,
-        39.13,
-        -3.12
+        25.0,
+        10.71,
+        30.43
       ]
     },
     "snapshot_data": {
-      "today_revenue": 170.5,
+      "today_revenue": 172.0,
       "today_sales": 25,
-      "items_sold": 39,
-      "avg_order_value": 6.82,
-      "todays_revenue_scale": -12.23,
-      "today_sales_scale": -10.71,
-      "items_sold_scale": -15.22,
-      "avg_order_value_scale": -1.73
+      "items_sold": 41,
+      "avg_order_value": 6.88,
+      "todays_revenue_scale": 0.88,
+      "today_sales_scale": 0.0,
+      "items_sold_scale": 5.13,
+      "avg_order_value_scale": 0.88
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 712.75,
+        "revenue": 884.75,
         "current_month": true,
-        "day": 4
+        "day": 5
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31997.25
+        "revenue": 32125.0
       }
     ],
     "best_sellers": {
       "name": [
         "Americano",
-        "Hot Chocolate",
-        "Cappuccino"
+        "Flat White",
+        "Hot Chocolate"
       ],
       "qty": [
-        27,
-        27,
-        26
+        29,
+        25,
+        24
       ],
       "scale": [
-        8.0,
-        107.69,
-        18.18
+        20.83,
+        66.67,
+        50.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 168.25,
-      "today_sales": 28,
-      "items_sold": 40,
-      "avg_order_value": 6.01,
-      "todays_revenue_scale": 56.51,
-      "today_sales_scale": 64.71,
-      "items_sold_scale": 66.67,
-      "avg_order_value_scale": -4.91
+      "today_revenue": 127.75,
+      "today_sales": 19,
+      "items_sold": 30,
+      "avg_order_value": 6.72,
+      "todays_revenue_scale": -24.07,
+      "today_sales_scale": -32.14,
+      "items_sold_scale": -25.0,
+      "avg_order_value_scale": 11.81
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 543.25,
+        "revenue": 671.0,
         "current_month": true,
-        "day": 4
+        "day": 5
       }
     ]
   },
@@ -203,7 +203,7 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 27353.0
+        "revenue": 27526.25
       }
     ],
     "best_sellers": {
@@ -213,25 +213,25 @@
         "Cold Brew"
       ],
       "qty": [
-        24,
-        21,
+        25,
+        22,
         21
       ],
       "scale": [
-        4.35,
-        50.0,
+        13.64,
+        29.41,
         -4.55
       ]
     },
     "snapshot_data": {
-      "today_revenue": 100.5,
-      "today_sales": 16,
-      "items_sold": 25,
-      "avg_order_value": 6.28,
-      "todays_revenue_scale": -34.21,
-      "today_sales_scale": -33.33,
-      "items_sold_scale": -30.56,
-      "avg_order_value_scale": -1.26
+      "today_revenue": 173.25,
+      "today_sales": 25,
+      "items_sold": 40,
+      "avg_order_value": 6.93,
+      "todays_revenue_scale": 72.39,
+      "today_sales_scale": 56.25,
+      "items_sold_scale": 60.0,
+      "avg_order_value_scale": 10.35
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 472.75,
+        "revenue": 646.0,
         "current_month": true,
-        "day": 4
+        "day": 5
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-04T12:42:34.568341+00:00"
+  "generated_at": "2026-12-05T00:33:44.447968+00:00"
 }
