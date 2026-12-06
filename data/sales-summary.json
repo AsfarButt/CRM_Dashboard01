@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 38864.75
+        "revenue": 39093.75
       }
     ],
     "best_sellers": {
       "name": [
         "Americano",
-        "Hot Chocolate",
-        "Flat White"
+        "Flat White",
+        "Hot Chocolate"
       ],
       "qty": [
-        35,
-        31,
-        30
+        32,
+        32,
+        31
       ],
       "scale": [
-        25.0,
-        10.71,
-        30.43
+        10.34,
+        45.45,
+        6.9
       ]
     },
     "snapshot_data": {
-      "today_revenue": 172.0,
-      "today_sales": 25,
-      "items_sold": 41,
-      "avg_order_value": 6.88,
-      "todays_revenue_scale": 0.88,
-      "today_sales_scale": 0.0,
-      "items_sold_scale": 5.13,
-      "avg_order_value_scale": 0.88
+      "today_revenue": 229.0,
+      "today_sales": 38,
+      "items_sold": 53,
+      "avg_order_value": 6.03,
+      "todays_revenue_scale": 33.14,
+      "today_sales_scale": 52.0,
+      "items_sold_scale": 29.27,
+      "avg_order_value_scale": -12.35
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 884.75,
+        "revenue": 1113.75,
         "current_month": true,
-        "day": 5
+        "day": 6
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 32125.0
+        "revenue": 32315.25
       }
     ],
     "best_sellers": {
       "name": [
         "Americano",
-        "Flat White",
-        "Hot Chocolate"
+        "Hot Chocolate",
+        "Flat White"
       ],
       "qty": [
-        29,
-        25,
-        24
+        28,
+        28,
+        25
       ],
       "scale": [
-        20.83,
-        66.67,
-        50.0
+        55.56,
+        55.56,
+        66.67
       ]
     },
     "snapshot_data": {
-      "today_revenue": 127.75,
-      "today_sales": 19,
-      "items_sold": 30,
-      "avg_order_value": 6.72,
-      "todays_revenue_scale": -24.07,
-      "today_sales_scale": -32.14,
-      "items_sold_scale": -25.0,
-      "avg_order_value_scale": 11.81
+      "today_revenue": 190.25,
+      "today_sales": 30,
+      "items_sold": 44,
+      "avg_order_value": 6.34,
+      "todays_revenue_scale": 48.92,
+      "today_sales_scale": 57.89,
+      "items_sold_scale": 46.67,
+      "avg_order_value_scale": -5.65
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 671.0,
+        "revenue": 861.25,
         "current_month": true,
-        "day": 5
+        "day": 6
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 27526.25
+        "revenue": 27641.0
       }
     ],
     "best_sellers": {
       "name": [
-        "Flat White",
         "Americano",
-        "Cold Brew"
+        "Flat White",
+        "Espresso"
       ],
       "qty": [
-        25,
         22,
-        21
+        22,
+        20
       ],
       "scale": [
-        13.64,
-        29.41,
-        -4.55
+        46.67,
+        4.76,
+        0.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 173.25,
-      "today_sales": 25,
-      "items_sold": 40,
-      "avg_order_value": 6.93,
-      "todays_revenue_scale": 72.39,
-      "today_sales_scale": 56.25,
-      "items_sold_scale": 60.0,
-      "avg_order_value_scale": 10.35
+      "today_revenue": 114.75,
+      "today_sales": 19,
+      "items_sold": 27,
+      "avg_order_value": 6.04,
+      "todays_revenue_scale": -33.77,
+      "today_sales_scale": -24.0,
+      "items_sold_scale": -32.5,
+      "avg_order_value_scale": -12.84
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 646.0,
+        "revenue": 760.75,
         "current_month": true,
-        "day": 5
+        "day": 6
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-05T23:46:20.182029+00:00"
+  "generated_at": "2026-12-06T05:33:16.093050+00:00"
 }
