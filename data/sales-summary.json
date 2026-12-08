@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 39295.5
+        "revenue": 39441.0
       }
     ],
     "best_sellers": {
       "name": [
-        "Americano",
         "Hot Chocolate",
-        "Cappuccino"
+        "Cappuccino",
+        "Iced Latte"
       ],
       "qty": [
         31,
-        31,
+        30,
         30
       ],
       "scale": [
-        -6.06,
-        6.9,
-        -11.76
+        3.33,
+        -11.76,
+        57.89
       ]
     },
     "snapshot_data": {
-      "today_revenue": 201.75,
-      "today_sales": 30,
-      "items_sold": 48,
-      "avg_order_value": 6.72,
-      "todays_revenue_scale": -11.9,
-      "today_sales_scale": -21.05,
-      "items_sold_scale": -9.43,
-      "avg_order_value_scale": 11.44
+      "today_revenue": 145.5,
+      "today_sales": 20,
+      "items_sold": 33,
+      "avg_order_value": 7.28,
+      "todays_revenue_scale": -27.88,
+      "today_sales_scale": -33.33,
+      "items_sold_scale": -31.25,
+      "avg_order_value_scale": 8.33
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 1315.5,
+        "revenue": 1461.0,
         "current_month": true,
-        "day": 7
+        "day": 8
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 32542.0
+        "revenue": 32677.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Americano",
         "Flat White",
+        "Americano",
         "Hot Chocolate"
       ],
       "qty": [
         28,
-        27,
-        27
+        26,
+        26
       ],
       "scale": [
-        47.37,
-        50.0,
-        28.57
+        75.0,
+        8.33,
+        18.18
       ]
     },
     "snapshot_data": {
-      "today_revenue": 226.75,
-      "today_sales": 33,
-      "items_sold": 53,
-      "avg_order_value": 6.87,
-      "todays_revenue_scale": 19.19,
-      "today_sales_scale": 10.0,
-      "items_sold_scale": 20.45,
-      "avg_order_value_scale": 8.36
+      "today_revenue": 135.25,
+      "today_sales": 20,
+      "items_sold": 32,
+      "avg_order_value": 6.76,
+      "todays_revenue_scale": -40.35,
+      "today_sales_scale": -39.39,
+      "items_sold_scale": -39.62,
+      "avg_order_value_scale": -1.6
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 1088.0,
+        "revenue": 1223.25,
         "current_month": true,
-        "day": 7
+        "day": 8
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 27791.5
+        "revenue": 27935.25
       }
     ],
     "best_sellers": {
       "name": [
         "Americano",
-        "Cold Brew",
-        "Mocha"
+        "Mocha",
+        "Cappuccino"
       ],
       "qty": [
-        29,
-        20,
-        18
+        28,
+        23,
+        19
       ],
       "scale": [
-        123.08,
-        11.11,
-        0.0
+        75.0,
+        15.0,
+        -5.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 150.5,
-      "today_sales": 24,
-      "items_sold": 36,
-      "avg_order_value": 6.27,
-      "todays_revenue_scale": 31.15,
-      "today_sales_scale": 26.32,
-      "items_sold_scale": 33.33,
-      "avg_order_value_scale": 3.81
+      "today_revenue": 143.75,
+      "today_sales": 23,
+      "items_sold": 33,
+      "avg_order_value": 6.25,
+      "todays_revenue_scale": -4.49,
+      "today_sales_scale": -4.17,
+      "items_sold_scale": -8.33,
+      "avg_order_value_scale": -0.32
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 911.25,
+        "revenue": 1055.0,
         "current_month": true,
-        "day": 7
+        "day": 8
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-07T18:18:22.899151+00:00"
+  "generated_at": "2026-12-08T09:37:04.977304+00:00"
 }
