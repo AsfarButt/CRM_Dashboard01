@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14050.75,
-  "L_total_revenue": 12984.75,
+  "total_revenue": 14036.75,
+  "L_total_revenue": 13078.25,
   "total_sales": 2147,
-  "L_total_sales": 1977,
+  "L_total_sales": 1990,
   "total_supplycost": 955.28,
   "L_total_supplycost": 919.8199999999999,
-  "total_profit": 13095.47,
-  "L_total_profit": 12064.93,
-  "revenue_scale": 8.21,
-  "sales_scale": 8.6,
+  "total_profit": 13081.47,
+  "L_total_profit": 12158.43,
+  "revenue_scale": 7.33,
+  "sales_scale": 7.89,
   "supplycost_scale": 3.86,
-  "profit_scale": 8.54,
+  "profit_scale": 7.59,
   "branch_revenue_details": {
-    "Downtown_revenue": 5661.25,
+    "Downtown_revenue": 5663.5,
     "Downtown_supplycost": 362.6,
-    "Riverside_revenue": 4149.25,
+    "Riverside_revenue": 4106.5,
     "Riverside_supplycost": 504.2,
-    "Uptown_revenue": 4240.25,
+    "Uptown_revenue": 4266.75,
     "Uptown_supplycost": 88.48
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-15",
-      "revenue": {
-        "Downtown": 233.0,
-        "Riverside": 189.5,
-        "Uptown": 136.75
-      }
-    },
     {
       "date": "2025-11-16",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 209.0,
         "Uptown": 107.75
       }
+    },
+    {
+      "date": "2025-12-14",
+      "revenue": {
+        "Downtown": 235.25,
+        "Riverside": 146.75,
+        "Uptown": 163.25
+      }
     }
   ],
   "this_month_supply_order": [
@@ -382,5 +382,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T12:09:35.291385+00:00"
+  "generated_at": "2026-12-15T13:40:17.989522+00:00"
 }

@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 40694.0
+        "revenue": 40850.0
       }
     ],
     "best_sellers": {
       "name": [
         "Cappuccino",
-        "Chai Latte",
-        "Iced Latte"
+        "Americano",
+        "Flat White"
       ],
       "qty": [
-        32,
         31,
+        30,
         29
       ],
       "scale": [
-        6.67,
-        34.78,
+        3.33,
+        15.38,
         3.57
       ]
     },
     "snapshot_data": {
-      "today_revenue": 235.25,
-      "today_sales": 38,
-      "items_sold": 55,
-      "avg_order_value": 6.19,
-      "todays_revenue_scale": -11.39,
-      "today_sales_scale": -2.56,
-      "items_sold_scale": -9.84,
-      "avg_order_value_scale": -9.1
+      "today_revenue": 156.0,
+      "today_sales": 25,
+      "items_sold": 38,
+      "avg_order_value": 6.24,
+      "todays_revenue_scale": -33.69,
+      "today_sales_scale": -34.21,
+      "items_sold_scale": -30.91,
+      "avg_order_value_scale": 0.81
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 2714.0,
+        "revenue": 2870.0,
         "current_month": true,
-        "day": 14
+        "day": 15
       }
     ]
   },
@@ -103,7 +103,7 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 33426.75
+        "revenue": 33593.75
       }
     ],
     "best_sellers": {
@@ -113,25 +113,25 @@
         "Iced Latte"
       ],
       "qty": [
-        22,
+        23,
         21,
-        21
+        20
       ],
       "scale": [
-        -18.52,
-        -8.7,
-        16.67
+        -17.86,
+        -19.23,
+        17.65
       ]
     },
     "snapshot_data": {
-      "today_revenue": 163.25,
-      "today_sales": 26,
-      "items_sold": 37,
-      "avg_order_value": 6.28,
-      "todays_revenue_scale": 51.51,
-      "today_sales_scale": 85.71,
-      "items_sold_scale": 48.0,
-      "avg_order_value_scale": -18.44
+      "today_revenue": 167.0,
+      "today_sales": 25,
+      "items_sold": 40,
+      "avg_order_value": 6.68,
+      "todays_revenue_scale": 2.3,
+      "today_sales_scale": -3.85,
+      "items_sold_scale": 8.11,
+      "avg_order_value_scale": 6.37
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 1972.75,
+        "revenue": 2139.75,
         "current_month": true,
-        "day": 14
+        "day": 15
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 28908.75
+        "revenue": 29000.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Hot Chocolate",
         "Cold Brew",
+        "Hot Chocolate",
         "Iced Latte"
       ],
       "qty": [
         29,
-        27,
+        26,
         22
       ],
       "scale": [
-        107.14,
-        35.0,
-        46.67
+        61.11,
+        62.5,
+        69.23
       ]
     },
     "snapshot_data": {
-      "today_revenue": 146.75,
-      "today_sales": 23,
-      "items_sold": 35,
-      "avg_order_value": 6.38,
-      "todays_revenue_scale": -29.78,
-      "today_sales_scale": -32.35,
-      "items_sold_scale": -28.57,
-      "avg_order_value_scale": 3.74
+      "today_revenue": 91.5,
+      "today_sales": 13,
+      "items_sold": 22,
+      "avg_order_value": 7.04,
+      "todays_revenue_scale": -37.65,
+      "today_sales_scale": -43.48,
+      "items_sold_scale": -37.14,
+      "avg_order_value_scale": 10.34
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 2028.5,
+        "revenue": 2120.0,
         "current_month": true,
-        "day": 14
+        "day": 15
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-14T12:09:34.544782+00:00"
+  "generated_at": "2026-12-15T13:40:17.275267+00:00"
 }
