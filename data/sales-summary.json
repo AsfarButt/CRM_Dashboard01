@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 40850.0
+        "revenue": 41032.25
       }
     ],
     "best_sellers": {
       "name": [
         "Cappuccino",
-        "Americano",
-        "Flat White"
+        "Chai Latte",
+        "Latte"
       ],
       "qty": [
         31,
-        30,
-        29
+        29,
+        28
       ],
       "scale": [
-        3.33,
-        15.38,
-        3.57
+        0.0,
+        3.57,
+        86.67
       ]
     },
     "snapshot_data": {
-      "today_revenue": 156.0,
-      "today_sales": 25,
-      "items_sold": 38,
-      "avg_order_value": 6.24,
-      "todays_revenue_scale": -33.69,
-      "today_sales_scale": -34.21,
-      "items_sold_scale": -30.91,
-      "avg_order_value_scale": 0.81
+      "today_revenue": 182.25,
+      "today_sales": 30,
+      "items_sold": 42,
+      "avg_order_value": 6.08,
+      "todays_revenue_scale": 16.83,
+      "today_sales_scale": 20.0,
+      "items_sold_scale": 10.53,
+      "avg_order_value_scale": -2.56
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 2870.0,
+        "revenue": 3052.25,
         "current_month": true,
-        "day": 15
+        "day": 16
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 33593.75
+        "revenue": 33709.5
       }
     ],
     "best_sellers": {
       "name": [
-        "Flat White",
         "Cold Brew",
+        "Chai Latte",
         "Iced Latte"
       ],
       "qty": [
-        23,
+        22,
         21,
-        20
+        21
       ],
       "scale": [
-        -17.86,
-        -19.23,
-        17.65
+        4.76,
+        23.53,
+        23.53
       ]
     },
     "snapshot_data": {
-      "today_revenue": 167.0,
-      "today_sales": 25,
-      "items_sold": 40,
-      "avg_order_value": 6.68,
-      "todays_revenue_scale": 2.3,
-      "today_sales_scale": -3.85,
-      "items_sold_scale": 8.11,
-      "avg_order_value_scale": 6.37
+      "today_revenue": 115.75,
+      "today_sales": 14,
+      "items_sold": 29,
+      "avg_order_value": 8.27,
+      "todays_revenue_scale": -30.69,
+      "today_sales_scale": -44.0,
+      "items_sold_scale": -27.5,
+      "avg_order_value_scale": 23.8
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 2139.75,
+        "revenue": 2255.5,
         "current_month": true,
-        "day": 15
+        "day": 16
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 29000.25
+        "revenue": 29176.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Cold Brew",
         "Hot Chocolate",
-        "Iced Latte"
+        "Cold Brew",
+        "Americano"
       ],
       "qty": [
-        29,
-        26,
-        22
+        27,
+        25,
+        23
       ],
       "scale": [
-        61.11,
-        62.5,
-        69.23
+        50.0,
+        13.64,
+        -4.17
       ]
     },
     "snapshot_data": {
-      "today_revenue": 91.5,
-      "today_sales": 13,
-      "items_sold": 22,
+      "today_revenue": 176.0,
+      "today_sales": 25,
+      "items_sold": 40,
       "avg_order_value": 7.04,
-      "todays_revenue_scale": -37.65,
-      "today_sales_scale": -43.48,
-      "items_sold_scale": -37.14,
-      "avg_order_value_scale": 10.34
+      "todays_revenue_scale": 92.35,
+      "today_sales_scale": 92.31,
+      "items_sold_scale": 81.82,
+      "avg_order_value_scale": 0.0
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 2120.0,
+        "revenue": 2296.0,
         "current_month": true,
-        "day": 15
+        "day": 16
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-15T13:40:17.275267+00:00"
+  "generated_at": "2026-12-16T08:20:41.603957+00:00"
 }
