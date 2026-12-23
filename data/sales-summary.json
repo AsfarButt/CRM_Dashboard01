@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 42101.0
+        "revenue": 42237.5
       }
     ],
     "best_sellers": {
       "name": [
         "Mocha",
         "Cold Brew",
-        "Flat White"
+        "Hot Chocolate"
       ],
       "qty": [
-        30,
-        26,
-        26
+        28,
+        25,
+        25
       ],
       "scale": [
-        20.0,
-        4.0,
-        -10.34
+        0.0,
+        -7.41,
+        -10.71
       ]
     },
     "snapshot_data": {
-      "today_revenue": 131.75,
-      "today_sales": 21,
-      "items_sold": 31,
-      "avg_order_value": 6.27,
-      "todays_revenue_scale": -37.71,
-      "today_sales_scale": -40.0,
-      "items_sold_scale": -36.73,
-      "avg_order_value_scale": 3.81
+      "today_revenue": 136.5,
+      "today_sales": 19,
+      "items_sold": 32,
+      "avg_order_value": 7.18,
+      "todays_revenue_scale": 3.61,
+      "today_sales_scale": -9.52,
+      "items_sold_scale": 3.23,
+      "avg_order_value_scale": 14.51
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4121.0,
+        "revenue": 4257.5,
         "current_month": true,
-        "day": 22
+        "day": 23
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 34695.75
+        "revenue": 34848.75
       }
     ],
     "best_sellers": {
       "name": [
         "Hot Chocolate",
-        "Chai Latte",
-        "Flat White"
+        "Flat White",
+        "Chai Latte"
       ],
       "qty": [
         27,
-        26,
-        23
+        27,
+        26
       ],
       "scale": [
-        92.86,
-        30.0,
-        0.0
+        58.82,
+        58.82,
+        23.81
       ]
     },
     "snapshot_data": {
-      "today_revenue": 155.5,
-      "today_sales": 21,
-      "items_sold": 34,
-      "avg_order_value": 7.4,
-      "todays_revenue_scale": -2.96,
-      "today_sales_scale": -22.22,
-      "items_sold_scale": -5.56,
-      "avg_order_value_scale": 24.58
+      "today_revenue": 153.0,
+      "today_sales": 23,
+      "items_sold": 33,
+      "avg_order_value": 6.65,
+      "todays_revenue_scale": -1.61,
+      "today_sales_scale": 9.52,
+      "items_sold_scale": -2.94,
+      "avg_order_value_scale": -10.14
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 3241.75,
+        "revenue": 3394.75,
         "current_month": true,
-        "day": 22
+        "day": 23
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 30077.25
+        "revenue": 30246.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Cappuccino",
+        "Mocha",
         "Chai Latte",
-        "Mocha"
+        "Cappuccino"
       ],
       "qty": [
         25,
-        25,
-        25
+        24,
+        23
       ],
       "scale": [
         25.0,
-        25.0,
-        38.89
+        9.09,
+        9.52
       ]
     },
     "snapshot_data": {
-      "today_revenue": 136.5,
-      "today_sales": 21,
-      "items_sold": 32,
-      "avg_order_value": 6.5,
-      "todays_revenue_scale": -20.29,
-      "today_sales_scale": -16.0,
-      "items_sold_scale": -17.95,
-      "avg_order_value_scale": -5.11
+      "today_revenue": 169.0,
+      "today_sales": 27,
+      "items_sold": 39,
+      "avg_order_value": 6.26,
+      "todays_revenue_scale": 23.81,
+      "today_sales_scale": 28.57,
+      "items_sold_scale": 21.88,
+      "avg_order_value_scale": -3.69
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 3197.0,
+        "revenue": 3366.0,
         "current_month": true,
-        "day": 22
+        "day": 23
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-22T18:41:32.989050+00:00"
+  "generated_at": "2026-12-23T04:37:04.737354+00:00"
 }

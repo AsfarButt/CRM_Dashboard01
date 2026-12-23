@@ -1,33 +1,25 @@
 {
-  "total_revenue": 13997.25,
-  "L_total_revenue": 13802.25,
-  "total_sales": 2143,
-  "L_total_sales": 2086,
-  "total_supplycost": 761.6800000000001,
+  "total_revenue": 13868.5,
+  "L_total_revenue": 13990.0,
+  "total_sales": 2119,
+  "L_total_sales": 2116,
+  "total_supplycost": 1024.72,
   "L_total_supplycost": 1327.5200000000002,
-  "total_profit": 13235.57,
-  "L_total_profit": 12474.73,
-  "revenue_scale": 1.41,
-  "sales_scale": 2.73,
-  "supplycost_scale": -42.62,
-  "profit_scale": 6.1,
+  "total_profit": 12843.78,
+  "L_total_profit": 12662.48,
+  "revenue_scale": -0.87,
+  "sales_scale": 0.14,
+  "supplycost_scale": -22.81,
+  "profit_scale": 1.43,
   "branch_revenue_details": {
-    "Downtown_revenue": 5624.75,
-    "Downtown_supplycost": 362.6,
-    "Riverside_revenue": 4141.5,
+    "Downtown_revenue": 5486.25,
+    "Downtown_supplycost": 625.64,
+    "Riverside_revenue": 4121.0,
     "Riverside_supplycost": 237.6,
-    "Uptown_revenue": 4231.0,
+    "Uptown_revenue": 4261.25,
     "Uptown_supplycost": 161.48000000000002
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-23",
-      "revenue": {
-        "Downtown": 270.25,
-        "Riverside": 157.0,
-        "Uptown": 125.25
-      }
-    },
     {
       "date": "2025-11-24",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 171.25,
         "Uptown": 160.25
       }
+    },
+    {
+      "date": "2025-12-22",
+      "revenue": {
+        "Downtown": 131.75,
+        "Riverside": 136.5,
+        "Uptown": 155.5
+      }
     }
   ],
   "this_month_supply_order": [
@@ -289,19 +289,19 @@
       ]
     },
     {
-      "material": "Flour",
-      "cost": 25.22,
-      "quantity": 13.0,
+      "material": "Coffee Beans (Robusta)",
+      "cost": 288.26,
+      "quantity": 29.0,
       "unit": "kg",
-      "delivery_date": "2025-11-23",
+      "delivery_date": "2025-12-22",
       "suppliers": [
         {
-          "supplier_id": "SUP-006",
-          "supplier": "Artisan Bakery Supply",
-          "cost": 25.22,
-          "quantity": 13.0,
+          "supplier_id": "SUP-001",
+          "supplier": "Highland Coffee Roasters",
+          "cost": 288.26,
+          "quantity": 29.0,
           "unit": "kg",
-          "delivery_date": "2025-11-23"
+          "delivery_date": "2025-12-22"
         }
       ]
     },
@@ -391,5 +391,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-22T18:41:33.630094+00:00"
+  "generated_at": "2026-12-23T04:37:05.576750+00:00"
 }
