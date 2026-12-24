@@ -1,33 +1,25 @@
 {
-  "total_revenue": 13868.5,
-  "L_total_revenue": 13990.0,
-  "total_sales": 2119,
-  "L_total_sales": 2116,
-  "total_supplycost": 1024.72,
-  "L_total_supplycost": 1327.5200000000002,
-  "total_profit": 12843.78,
-  "L_total_profit": 12662.48,
-  "revenue_scale": -0.87,
-  "sales_scale": 0.14,
-  "supplycost_scale": -22.81,
-  "profit_scale": 1.43,
+  "total_revenue": 13938.25,
+  "L_total_revenue": 14162.25,
+  "total_sales": 2125,
+  "L_total_sales": 2146,
+  "total_supplycost": 1042.4,
+  "L_total_supplycost": 1310.42,
+  "total_profit": 12895.85,
+  "L_total_profit": 12851.83,
+  "revenue_scale": -1.58,
+  "sales_scale": -0.98,
+  "supplycost_scale": -20.45,
+  "profit_scale": 0.34,
   "branch_revenue_details": {
-    "Downtown_revenue": 5486.25,
-    "Downtown_supplycost": 625.64,
-    "Riverside_revenue": 4121.0,
+    "Downtown_revenue": 5449.75,
+    "Downtown_supplycost": 643.3199999999999,
+    "Riverside_revenue": 4192.75,
     "Riverside_supplycost": 237.6,
-    "Uptown_revenue": 4261.25,
+    "Uptown_revenue": 4295.75,
     "Uptown_supplycost": 161.48000000000002
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-24",
-      "revenue": {
-        "Downtown": 173.0,
-        "Riverside": 97.25,
-        "Uptown": 118.5
-      }
-    },
     {
       "date": "2025-11-25",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 136.5,
         "Uptown": 155.5
       }
+    },
+    {
+      "date": "2025-12-23",
+      "revenue": {
+        "Downtown": 136.5,
+        "Riverside": 169.0,
+        "Uptown": 153.0
+      }
     }
   ],
   "this_month_supply_order": [
@@ -323,6 +323,23 @@
       ]
     },
     {
+      "material": "Napkins/Sleeves",
+      "cost": 17.68,
+      "quantity": 884.0,
+      "unit": "count",
+      "delivery_date": "2025-12-23",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-008",
+          "supplier": "Standard Supply Co.",
+          "cost": 17.68,
+          "quantity": 884.0,
+          "unit": "count",
+          "delivery_date": "2025-12-23"
+        }
+      ]
+    },
+    {
       "material": "Oat Milk",
       "cost": 60.0,
       "quantity": 30.0,
@@ -391,5 +408,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-23T22:31:01.381756+00:00"
+  "generated_at": "2026-12-24T04:42:28.526549+00:00"
 }
