@@ -1,33 +1,25 @@
 {
-  "total_revenue": 13938.25,
-  "L_total_revenue": 14162.25,
-  "total_sales": 2125,
-  "L_total_sales": 2146,
-  "total_supplycost": 1042.4,
-  "L_total_supplycost": 1310.42,
-  "total_profit": 12895.85,
-  "L_total_profit": 12851.83,
-  "revenue_scale": -1.58,
-  "sales_scale": -0.98,
-  "supplycost_scale": -20.45,
-  "profit_scale": 0.34,
+  "total_revenue": 13918.25,
+  "L_total_revenue": 14127.75,
+  "total_sales": 2124,
+  "L_total_sales": 2138,
+  "total_supplycost": 1383.1399999999999,
+  "L_total_supplycost": 911.7199999999999,
+  "total_profit": 12535.11,
+  "L_total_profit": 13216.03,
+  "revenue_scale": -1.48,
+  "sales_scale": -0.65,
+  "supplycost_scale": 51.71,
+  "profit_scale": -5.15,
   "branch_revenue_details": {
-    "Downtown_revenue": 5449.75,
+    "Downtown_revenue": 5505.75,
     "Downtown_supplycost": 643.3199999999999,
-    "Riverside_revenue": 4192.75,
+    "Riverside_revenue": 4169.25,
     "Riverside_supplycost": 237.6,
-    "Uptown_revenue": 4295.75,
-    "Uptown_supplycost": 161.48000000000002
+    "Uptown_revenue": 4243.25,
+    "Uptown_supplycost": 502.22
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-25",
-      "revenue": {
-        "Downtown": 158.75,
-        "Riverside": 146.0,
-        "Uptown": 153.75
-      }
-    },
     {
       "date": "2025-11-26",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 169.0,
         "Uptown": 153.0
       }
+    },
+    {
+      "date": "2025-12-24",
+      "revenue": {
+        "Downtown": 214.75,
+        "Riverside": 122.5,
+        "Uptown": 101.25
+      }
     }
   ],
   "this_month_supply_order": [
@@ -273,8 +273,8 @@
     },
     {
       "material": "Coffee Beans (Arabica)",
-      "cost": 277.38,
-      "quantity": 23.0,
+      "cost": 618.12,
+      "quantity": 50.0,
       "unit": "kg",
       "delivery_date": "2025-11-30",
       "suppliers": [
@@ -285,6 +285,14 @@
           "quantity": 23.0,
           "unit": "kg",
           "delivery_date": "2025-11-30"
+        },
+        {
+          "supplier_id": "SUP-002",
+          "supplier": "Bean Traders Co.",
+          "cost": 340.74,
+          "quantity": 27.0,
+          "unit": "kg",
+          "delivery_date": "2025-12-24"
         }
       ]
     },
@@ -408,5 +416,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-24T22:27:16.173506+00:00"
+  "generated_at": "2026-12-25T04:24:42.007291+00:00"
 }
