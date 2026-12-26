@@ -1,33 +1,25 @@
 {
-  "total_revenue": 13918.25,
-  "L_total_revenue": 14127.75,
-  "total_sales": 2124,
-  "L_total_sales": 2138,
-  "total_supplycost": 1383.1399999999999,
+  "total_revenue": 13989.25,
+  "L_total_revenue": 14115.0,
+  "total_sales": 2123,
+  "L_total_sales": 2137,
+  "total_supplycost": 1294.66,
   "L_total_supplycost": 911.7199999999999,
-  "total_profit": 12535.11,
-  "L_total_profit": 13216.03,
-  "revenue_scale": -1.48,
-  "sales_scale": -0.65,
-  "supplycost_scale": 51.71,
-  "profit_scale": -5.15,
+  "total_profit": 12694.59,
+  "L_total_profit": 13203.28,
+  "revenue_scale": -0.89,
+  "sales_scale": -0.66,
+  "supplycost_scale": 42.0,
+  "profit_scale": -3.85,
   "branch_revenue_details": {
-    "Downtown_revenue": 5505.75,
+    "Downtown_revenue": 5565.0,
     "Downtown_supplycost": 643.3199999999999,
-    "Riverside_revenue": 4169.25,
+    "Riverside_revenue": 4168.25,
     "Riverside_supplycost": 237.6,
-    "Uptown_revenue": 4243.25,
-    "Uptown_supplycost": 502.22
+    "Uptown_revenue": 4256.0,
+    "Uptown_supplycost": 413.74
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-26",
-      "revenue": {
-        "Downtown": 137.25,
-        "Riverside": 137.5,
-        "Uptown": 127.75
-      }
-    },
     {
       "date": "2025-11-27",
       "revenue": {
@@ -251,23 +243,31 @@
         "Riverside": 122.5,
         "Uptown": 101.25
       }
+    },
+    {
+      "date": "2025-12-25",
+      "revenue": {
+        "Downtown": 196.5,
+        "Riverside": 136.5,
+        "Uptown": 140.5
+      }
     }
   ],
   "this_month_supply_order": [
     {
       "material": "Chai Concentrate",
-      "cost": 161.48000000000002,
-      "quantity": 12.0,
+      "cost": 73.0,
+      "quantity": 5.0,
       "unit": "L",
-      "delivery_date": "2025-11-26",
+      "delivery_date": "2025-12-15",
       "suppliers": [
         {
           "supplier_id": "SUP-010",
           "supplier": "Cascade Syrup Works",
-          "cost": 161.48000000000002,
-          "quantity": 12.0,
+          "cost": 73.0,
+          "quantity": 5.0,
           "unit": "L",
-          "delivery_date": "2025-11-26"
+          "delivery_date": "2025-12-15"
         }
       ]
     },
@@ -416,5 +416,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-25T22:25:33.243954+00:00"
+  "generated_at": "2026-12-26T04:23:01.547434+00:00"
 }
