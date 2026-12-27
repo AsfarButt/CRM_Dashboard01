@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 42831.0
+        "revenue": 43114.75
       }
     ],
     "best_sellers": {
       "name": [
-        "Chai Latte",
-        "Americano",
-        "Cold Brew"
+        "Cold Brew",
+        "Espresso",
+        "Cappuccino"
       ],
       "qty": [
+        30,
         28,
-        26,
-        26
+        27
       ],
       "scale": [
-        0.0,
-        30.0,
-        -3.7
+        15.38,
+        33.33,
+        0.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 182.25,
-      "today_sales": 27,
-      "items_sold": 43,
-      "avg_order_value": 6.75,
-      "todays_revenue_scale": -7.25,
-      "today_sales_scale": -3.57,
-      "items_sold_scale": -6.52,
-      "avg_order_value_scale": -3.85
+      "today_revenue": 283.75,
+      "today_sales": 40,
+      "items_sold": 64,
+      "avg_order_value": 7.09,
+      "todays_revenue_scale": 55.69,
+      "today_sales_scale": 48.15,
+      "items_sold_scale": 48.84,
+      "avg_order_value_scale": 5.04
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4851.0,
+        "revenue": 5134.75,
         "current_month": true,
-        "day": 26
+        "day": 27
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 35182.5
+        "revenue": 35376.75
       }
     ],
     "best_sellers": {
       "name": [
-        "Espresso",
-        "Chai Latte",
-        "Hot Chocolate"
+        "Hot Chocolate",
+        "Latte",
+        "Chai Latte"
       ],
       "qty": [
+        25,
         24,
-        23,
-        23
+        22
       ],
       "scale": [
-        9.09,
-        -11.54,
-        27.78
+        25.0,
+        26.32,
+        -18.52
       ]
     },
     "snapshot_data": {
-      "today_revenue": 92.0,
-      "today_sales": 14,
-      "items_sold": 22,
-      "avg_order_value": 6.57,
-      "todays_revenue_scale": -34.52,
-      "today_sales_scale": -36.36,
-      "items_sold_scale": -35.29,
-      "avg_order_value_scale": 2.82
+      "today_revenue": 194.25,
+      "today_sales": 28,
+      "items_sold": 45,
+      "avg_order_value": 6.94,
+      "todays_revenue_scale": 111.14,
+      "today_sales_scale": 100.0,
+      "items_sold_scale": 104.55,
+      "avg_order_value_scale": 5.63
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 3728.5,
+        "revenue": 3922.75,
         "current_month": true,
-        "day": 26
+        "day": 27
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 30714.0
+        "revenue": 30826.75
       }
     ],
     "best_sellers": {
       "name": [
-        "Mocha",
         "Cappuccino",
-        "Chai Latte"
+        "Mocha",
+        "Flat White"
       ],
       "qty": [
-        28,
         27,
-        25
+        25,
+        22
       ],
       "scale": [
-        33.33,
-        22.73,
-        31.58
+        35.0,
+        13.64,
+        83.33
       ]
     },
     "snapshot_data": {
-      "today_revenue": 208.75,
-      "today_sales": 28,
-      "items_sold": 46,
-      "avg_order_value": 7.46,
-      "todays_revenue_scale": 52.93,
-      "today_sales_scale": 47.37,
-      "items_sold_scale": 43.75,
-      "avg_order_value_scale": 3.9
+      "today_revenue": 112.75,
+      "today_sales": 19,
+      "items_sold": 25,
+      "avg_order_value": 5.93,
+      "todays_revenue_scale": -45.99,
+      "today_sales_scale": -32.14,
+      "items_sold_scale": -45.65,
+      "avg_order_value_scale": -20.51
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 3833.75,
+        "revenue": 3946.5,
         "current_month": true,
-        "day": 26
+        "day": 27
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-26T21:19:54.524219+00:00"
+  "generated_at": "2026-12-27T04:00:35.753339+00:00"
 }
