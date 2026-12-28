@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14033.75,
-  "L_total_revenue": 14178.75,
-  "total_sales": 2122,
-  "L_total_sales": 2156,
-  "total_supplycost": 1294.66,
-  "L_total_supplycost": 1000.1999999999999,
-  "total_profit": 12739.09,
-  "L_total_profit": 13178.55,
-  "revenue_scale": -1.02,
-  "sales_scale": -1.58,
-  "supplycost_scale": 29.44,
-  "profit_scale": -3.33,
+  "total_revenue": 14131.0,
+  "L_total_revenue": 14248.0,
+  "total_sales": 2139,
+  "L_total_sales": 2169,
+  "total_supplycost": 1334.3500000000001,
+  "L_total_supplycost": 940.2099999999999,
+  "total_profit": 12796.65,
+  "L_total_profit": 13307.79,
+  "revenue_scale": -0.82,
+  "sales_scale": -1.38,
+  "supplycost_scale": 41.92,
+  "profit_scale": -3.84,
   "branch_revenue_details": {
-    "Downtown_revenue": 5556.25,
+    "Downtown_revenue": 5599.5,
     "Downtown_supplycost": 643.3199999999999,
-    "Riverside_revenue": 4248.25,
-    "Riverside_supplycost": 237.6,
-    "Uptown_revenue": 4229.25,
-    "Uptown_supplycost": 413.74
+    "Riverside_revenue": 4262.5,
+    "Riverside_supplycost": 201.28,
+    "Uptown_revenue": 4269.0,
+    "Uptown_supplycost": 489.75
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-28",
-      "revenue": {
-        "Downtown": 240.5,
-        "Riverside": 98.5,
-        "Uptown": 154.5
-      }
-    },
     {
       "date": "2025-11-29",
       "revenue": {
@@ -251,9 +243,34 @@
         "Riverside": 208.75,
         "Uptown": 92.0
       }
+    },
+    {
+      "date": "2025-12-27",
+      "revenue": {
+        "Downtown": 283.75,
+        "Riverside": 112.75,
+        "Uptown": 194.25
+      }
     }
   ],
   "this_month_supply_order": [
+    {
+      "material": "Butter",
+      "cost": 76.01,
+      "quantity": 11.0,
+      "unit": "kg",
+      "delivery_date": "2025-12-27",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-006",
+          "supplier": "Artisan Bakery Supply",
+          "cost": 76.01,
+          "quantity": 11.0,
+          "unit": "kg",
+          "delivery_date": "2025-12-27"
+        }
+      ]
+    },
     {
       "material": "Chai Concentrate",
       "cost": 73.0,
@@ -310,23 +327,6 @@
           "quantity": 29.0,
           "unit": "kg",
           "delivery_date": "2025-12-22"
-        }
-      ]
-    },
-    {
-      "material": "Lids",
-      "cost": 36.32,
-      "quantity": 908.0,
-      "unit": "count",
-      "delivery_date": "2025-11-28",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-007",
-          "supplier": "EcoPack Solutions",
-          "cost": 36.32,
-          "quantity": 908.0,
-          "unit": "count",
-          "delivery_date": "2025-11-28"
         }
       ]
     },
@@ -416,5 +416,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-27T21:51:02.234988+00:00"
+  "generated_at": "2026-12-28T04:30:46.849200+00:00"
 }
