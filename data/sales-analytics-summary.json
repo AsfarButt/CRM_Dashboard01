@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14131.0,
-  "L_total_revenue": 14248.0,
+  "total_revenue": 14167.25,
+  "L_total_revenue": 14361.0,
   "total_sales": 2139,
-  "L_total_sales": 2169,
-  "total_supplycost": 1334.3500000000001,
-  "L_total_supplycost": 940.2099999999999,
-  "total_profit": 12796.65,
-  "L_total_profit": 13307.79,
-  "revenue_scale": -0.82,
-  "sales_scale": -1.38,
-  "supplycost_scale": 41.92,
-  "profit_scale": -3.84,
+  "L_total_sales": 2182,
+  "total_supplycost": 1319.49,
+  "L_total_supplycost": 976.53,
+  "total_profit": 12847.76,
+  "L_total_profit": 13384.47,
+  "revenue_scale": -1.35,
+  "sales_scale": -1.97,
+  "supplycost_scale": 35.12,
+  "profit_scale": -4.01,
   "branch_revenue_details": {
-    "Downtown_revenue": 5599.5,
-    "Downtown_supplycost": 643.3199999999999,
-    "Riverside_revenue": 4262.5,
-    "Riverside_supplycost": 201.28,
-    "Uptown_revenue": 4269.0,
+    "Downtown_revenue": 5625.75,
+    "Downtown_supplycost": 688.64,
+    "Riverside_revenue": 4290.75,
+    "Riverside_supplycost": 141.1,
+    "Uptown_revenue": 4250.75,
     "Uptown_supplycost": 489.75
   },
   "daily_revenue": [
-    {
-      "date": "2025-11-29",
-      "revenue": {
-        "Downtown": 229.25,
-        "Riverside": 159.25,
-        "Uptown": 173.25
-      }
-    },
     {
       "date": "2025-11-30",
       "revenue": {
@@ -251,6 +243,14 @@
         "Riverside": 112.75,
         "Uptown": 194.25
       }
+    },
+    {
+      "date": "2025-12-28",
+      "revenue": {
+        "Downtown": 255.5,
+        "Riverside": 187.5,
+        "Uptown": 155.0
+      }
     }
   ],
   "this_month_supply_order": [
@@ -285,6 +285,23 @@
           "quantity": 5.0,
           "unit": "L",
           "delivery_date": "2025-12-15"
+        }
+      ]
+    },
+    {
+      "material": "Chocolate Sauce",
+      "cost": 45.32,
+      "quantity": 4.0,
+      "unit": "L",
+      "delivery_date": "2025-12-28",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-009",
+          "supplier": "Sweetline Flavors",
+          "cost": 45.32,
+          "quantity": 4.0,
+          "unit": "L",
+          "delivery_date": "2025-12-28"
         }
       ]
     },
@@ -380,41 +397,7 @@
           "delivery_date": "2025-12-18"
         }
       ]
-    },
-    {
-      "material": "Sugar",
-      "cost": 15.72,
-      "quantity": 12.0,
-      "unit": "kg",
-      "delivery_date": "2025-11-29",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-005",
-          "supplier": "Golden Wheat Milling",
-          "cost": 15.72,
-          "quantity": 12.0,
-          "unit": "kg",
-          "delivery_date": "2025-11-29"
-        }
-      ]
-    },
-    {
-      "material": "Whole Milk",
-      "cost": 44.46,
-      "quantity": 38.0,
-      "unit": "L",
-      "delivery_date": "2025-11-29",
-      "suppliers": [
-        {
-          "supplier_id": "SUP-004",
-          "supplier": "Meadowbrook Farms",
-          "cost": 44.46,
-          "quantity": 38.0,
-          "unit": "L",
-          "delivery_date": "2025-11-29"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-28T15:27:51.698040+00:00"
+  "generated_at": "2026-12-29T01:27:12.761073+00:00"
 }

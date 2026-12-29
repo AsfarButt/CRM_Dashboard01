@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 43370.25
+        "revenue": 43526.0
       }
     ],
     "best_sellers": {
       "name": [
         "Espresso",
-        "Cold Brew",
-        "Latte"
+        "Latte",
+        "Cappuccino"
       ],
       "qty": [
-        33,
-        30,
+        34,
+        32,
         30
       ],
       "scale": [
-        65.0,
-        30.43,
-        50.0
+        54.55,
+        77.78,
+        20.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 255.5,
-      "today_sales": 37,
-      "items_sold": 61,
-      "avg_order_value": 6.91,
-      "todays_revenue_scale": -9.96,
-      "today_sales_scale": -7.5,
-      "items_sold_scale": -4.69,
-      "avg_order_value_scale": -2.54
+      "today_revenue": 155.75,
+      "today_sales": 24,
+      "items_sold": 38,
+      "avg_order_value": 6.49,
+      "todays_revenue_scale": -39.04,
+      "today_sales_scale": -35.14,
+      "items_sold_scale": -37.7,
+      "avg_order_value_scale": -6.08
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 5390.25,
+        "revenue": 5546.0,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 35531.75
+        "revenue": 35697.75
       }
     ],
     "best_sellers": {
       "name": [
-        "Latte",
+        "Espresso",
         "Cappuccino",
-        "Espresso"
+        "Latte"
       ],
       "qty": [
+        28,
         25,
-        23,
-        23
+        22
       ],
       "scale": [
+        27.27,
         13.64,
-        9.52,
-        -11.54
+        -4.35
       ]
     },
     "snapshot_data": {
-      "today_revenue": 155.0,
-      "today_sales": 25,
-      "items_sold": 36,
-      "avg_order_value": 6.2,
-      "todays_revenue_scale": -20.21,
-      "today_sales_scale": -10.71,
-      "items_sold_scale": -20.0,
-      "avg_order_value_scale": -10.66
+      "today_revenue": 166.0,
+      "today_sales": 22,
+      "items_sold": 38,
+      "avg_order_value": 7.55,
+      "todays_revenue_scale": 7.1,
+      "today_sales_scale": -12.0,
+      "items_sold_scale": 5.56,
+      "avg_order_value_scale": 21.77
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4077.75,
+        "revenue": 4243.75,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31014.25
+        "revenue": 31119.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Mocha",
+        "Latte",
         "Cappuccino",
-        "Latte"
+        "Mocha"
       ],
       "qty": [
-        25,
-        25,
+        26,
+        24,
         23
       ],
       "scale": [
-        0.0,
-        13.64,
-        91.67
+        100.0,
+        -4.0,
+        -8.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 187.5,
-      "today_sales": 25,
-      "items_sold": 41,
-      "avg_order_value": 7.5,
-      "todays_revenue_scale": 66.3,
-      "today_sales_scale": 31.58,
-      "items_sold_scale": 64.0,
-      "avg_order_value_scale": 26.48
+      "today_revenue": 105.0,
+      "today_sales": 17,
+      "items_sold": 24,
+      "avg_order_value": 6.18,
+      "todays_revenue_scale": -44.0,
+      "today_sales_scale": -32.0,
+      "items_sold_scale": -41.46,
+      "avg_order_value_scale": -17.6
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4134.0,
+        "revenue": 4239.0,
         "current_month": true,
-        "day": 28
+        "day": 29
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-28T15:27:50.886281+00:00"
+  "generated_at": "2026-12-29T01:27:12.028698+00:00"
 }
