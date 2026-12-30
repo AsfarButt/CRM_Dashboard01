@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 43526.0
+        "revenue": 43664.0
       }
     ],
     "best_sellers": {
       "name": [
-        "Espresso",
         "Latte",
-        "Cappuccino"
+        "Cold Brew",
+        "Espresso"
       ],
       "qty": [
-        34,
+        35,
         32,
-        30
+        31
       ],
       "scale": [
-        54.55,
-        77.78,
-        20.0
+        84.21,
+        28.0,
+        55.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 155.75,
-      "today_sales": 24,
-      "items_sold": 38,
-      "avg_order_value": 6.49,
-      "todays_revenue_scale": -39.04,
-      "today_sales_scale": -35.14,
-      "items_sold_scale": -37.7,
-      "avg_order_value_scale": -6.08
+      "today_revenue": 138.0,
+      "today_sales": 21,
+      "items_sold": 32,
+      "avg_order_value": 6.57,
+      "todays_revenue_scale": -11.4,
+      "today_sales_scale": -12.5,
+      "items_sold_scale": -15.79,
+      "avg_order_value_scale": 1.23
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 5546.0,
+        "revenue": 5684.0,
         "current_month": true,
-        "day": 29
+        "day": 30
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 35697.75
+        "revenue": 35894.75
       }
     ],
     "best_sellers": {
       "name": [
         "Espresso",
         "Cappuccino",
-        "Latte"
+        "Chai Latte"
       ],
       "qty": [
-        28,
-        25,
-        22
+        31,
+        26,
+        23
       ],
       "scale": [
-        27.27,
-        13.64,
-        -4.35
+        40.91,
+        13.04,
+        -11.54
       ]
     },
     "snapshot_data": {
-      "today_revenue": 166.0,
-      "today_sales": 22,
-      "items_sold": 38,
-      "avg_order_value": 7.55,
-      "todays_revenue_scale": 7.1,
-      "today_sales_scale": -12.0,
-      "items_sold_scale": 5.56,
-      "avg_order_value_scale": 21.77
+      "today_revenue": 197.0,
+      "today_sales": 25,
+      "items_sold": 45,
+      "avg_order_value": 7.88,
+      "todays_revenue_scale": 18.67,
+      "today_sales_scale": 13.64,
+      "items_sold_scale": 18.42,
+      "avg_order_value_scale": 4.37
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4243.75,
+        "revenue": 4440.75,
         "current_month": true,
-        "day": 29
+        "day": 30
       }
     ]
   },
@@ -203,7 +203,7 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31119.25
+        "revenue": 31274.5
       }
     ],
     "best_sellers": {
@@ -213,25 +213,25 @@
         "Mocha"
       ],
       "qty": [
-        26,
-        24,
-        23
+        29,
+        22,
+        22
       ],
       "scale": [
-        100.0,
-        -4.0,
-        -8.0
+        107.14,
+        -4.35,
+        -12.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 105.0,
-      "today_sales": 17,
-      "items_sold": 24,
-      "avg_order_value": 6.18,
-      "todays_revenue_scale": -44.0,
-      "today_sales_scale": -32.0,
-      "items_sold_scale": -41.46,
-      "avg_order_value_scale": -17.6
+      "today_revenue": 155.25,
+      "today_sales": 23,
+      "items_sold": 36,
+      "avg_order_value": 6.75,
+      "todays_revenue_scale": 47.86,
+      "today_sales_scale": 35.29,
+      "items_sold_scale": 50.0,
+      "avg_order_value_scale": 9.22
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4239.0,
+        "revenue": 4394.25,
         "current_month": true,
-        "day": 29
+        "day": 30
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-29T23:01:07.096398+00:00"
+  "generated_at": "2026-12-30T04:44:52.720896+00:00"
 }
