@@ -1,22 +1,22 @@
 {
-  "total_revenue": 14028.75,
-  "L_total_revenue": 14584.5,
-  "total_sales": 2115,
-  "L_total_sales": 2212,
-  "total_supplycost": 982.11,
-  "L_total_supplycost": 877.71,
-  "total_profit": 13046.64,
-  "L_total_profit": 13706.79,
-  "revenue_scale": -3.81,
-  "sales_scale": -4.39,
-  "supplycost_scale": 11.89,
-  "profit_scale": -4.82,
+  "total_revenue": 14519.0,
+  "L_total_revenue": 14205.5,
+  "total_sales": 2184,
+  "L_total_sales": 2155,
+  "total_supplycost": 1094.67,
+  "L_total_supplycost": 847.46,
+  "total_profit": 13424.33,
+  "L_total_profit": 13358.04,
+  "revenue_scale": 2.21,
+  "sales_scale": 1.35,
+  "supplycost_scale": 29.17,
+  "profit_scale": 0.5,
   "branch_revenue_details": {
-    "Downtown_revenue": 5546.0,
-    "Downtown_supplycost": 351.26,
-    "Riverside_revenue": 4239.0,
+    "Downtown_revenue": 5684.0,
+    "Downtown_supplycost": 463.82,
+    "Riverside_revenue": 4394.25,
     "Riverside_supplycost": 141.1,
-    "Uptown_revenue": 4243.75,
+    "Uptown_revenue": 4440.75,
     "Uptown_supplycost": 489.75
   },
   "daily_revenue": [
@@ -251,9 +251,34 @@
         "Riverside": 105.0,
         "Uptown": 166.0
       }
+    },
+    {
+      "date": "2025-12-30",
+      "revenue": {
+        "Downtown": 138.0,
+        "Riverside": 155.25,
+        "Uptown": 197.0
+      }
     }
   ],
   "this_month_supply_order": [
+    {
+      "material": "Almond Milk",
+      "cost": 76.26,
+      "quantity": 31.0,
+      "unit": "L",
+      "delivery_date": "2025-12-30",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-003",
+          "supplier": "Fresh Valley Dairy",
+          "cost": 76.26,
+          "quantity": 31.0,
+          "unit": "L",
+          "delivery_date": "2025-12-30"
+        }
+      ]
+    },
     {
       "material": "Butter",
       "cost": 76.01,
@@ -372,7 +397,24 @@
           "delivery_date": "2025-12-18"
         }
       ]
+    },
+    {
+      "material": "Whole Milk",
+      "cost": 36.3,
+      "quantity": 30.0,
+      "unit": "L",
+      "delivery_date": "2025-12-30",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-004",
+          "supplier": "Meadowbrook Farms",
+          "cost": 36.3,
+          "quantity": 30.0,
+          "unit": "L",
+          "delivery_date": "2025-12-30"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-30T23:21:48.197108+00:00"
+  "generated_at": "2026-12-31T04:50:37.298093+00:00"
 }

@@ -3,35 +3,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 43664.0
+        "revenue": 43859.0
       }
     ],
     "best_sellers": {
       "name": [
         "Latte",
         "Cold Brew",
-        "Espresso"
+        "Cappuccino"
       ],
       "qty": [
-        35,
         32,
-        31
+        31,
+        30
       ],
       "scale": [
-        84.21,
-        28.0,
-        55.0
+        52.38,
+        19.23,
+        42.86
       ]
     },
     "snapshot_data": {
-      "today_revenue": 138.0,
-      "today_sales": 21,
-      "items_sold": 32,
-      "avg_order_value": 6.57,
-      "todays_revenue_scale": -11.4,
-      "today_sales_scale": -12.5,
-      "items_sold_scale": -15.79,
-      "avg_order_value_scale": 1.23
+      "today_revenue": 195.0,
+      "today_sales": 28,
+      "items_sold": 43,
+      "avg_order_value": 6.96,
+      "todays_revenue_scale": 41.3,
+      "today_sales_scale": 33.33,
+      "items_sold_scale": 34.38,
+      "avg_order_value_scale": 5.94
     },
     "monthly_revenue": [
       {
@@ -93,9 +93,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 5684.0,
+        "revenue": 5879.0,
         "current_month": true,
-        "day": 30
+        "day": 31
       }
     ]
   },
@@ -103,35 +103,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 35894.75
+        "revenue": 36008.25
       }
     ],
     "best_sellers": {
       "name": [
-        "Espresso",
         "Cappuccino",
+        "Espresso",
         "Chai Latte"
       ],
       "qty": [
-        31,
-        26,
-        23
+        29,
+        27,
+        24
       ],
       "scale": [
-        40.91,
-        13.04,
-        -11.54
+        26.09,
+        0.0,
+        4.35
       ]
     },
     "snapshot_data": {
-      "today_revenue": 197.0,
-      "today_sales": 25,
-      "items_sold": 45,
-      "avg_order_value": 7.88,
-      "todays_revenue_scale": 18.67,
-      "today_sales_scale": 13.64,
-      "items_sold_scale": 18.42,
-      "avg_order_value_scale": 4.37
+      "today_revenue": 113.5,
+      "today_sales": 17,
+      "items_sold": 28,
+      "avg_order_value": 6.68,
+      "todays_revenue_scale": -42.39,
+      "today_sales_scale": -32.0,
+      "items_sold_scale": -37.78,
+      "avg_order_value_scale": -15.23
     },
     "monthly_revenue": [
       {
@@ -193,9 +193,9 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4440.75,
+        "revenue": 4554.25,
         "current_month": true,
-        "day": 30
+        "day": 31
       }
     ]
   },
@@ -203,35 +203,35 @@
     "annual_revenue": [
       {
         "year": 2025,
-        "revenue": 31274.5
+        "revenue": 31447.25
       }
     ],
     "best_sellers": {
       "name": [
         "Latte",
-        "Cappuccino",
+        "Chai Latte",
         "Mocha"
       ],
       "qty": [
-        29,
-        22,
-        22
+        30,
+        23,
+        23
       ],
       "scale": [
-        107.14,
-        -4.35,
-        -12.0
+        100.0,
+        0.0,
+        0.0
       ]
     },
     "snapshot_data": {
-      "today_revenue": 155.25,
-      "today_sales": 23,
-      "items_sold": 36,
-      "avg_order_value": 6.75,
-      "todays_revenue_scale": 47.86,
-      "today_sales_scale": 35.29,
-      "items_sold_scale": 50.0,
-      "avg_order_value_scale": 9.22
+      "today_revenue": 172.75,
+      "today_sales": 24,
+      "items_sold": 39,
+      "avg_order_value": 7.2,
+      "todays_revenue_scale": 11.27,
+      "today_sales_scale": 4.35,
+      "items_sold_scale": 8.33,
+      "avg_order_value_scale": 6.67
     },
     "monthly_revenue": [
       {
@@ -293,12 +293,12 @@
       {
         "month": 12,
         "year": 2026,
-        "revenue": 4394.25,
+        "revenue": 4567.0,
         "current_month": true,
-        "day": 30
+        "day": 31
       }
     ]
   },
   "total_sales_records": 30014,
-  "generated_at": "2026-12-30T23:21:47.226211+00:00"
+  "generated_at": "2026-12-31T04:50:36.658373+00:00"
 }
