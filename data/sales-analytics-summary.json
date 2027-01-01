@@ -1,33 +1,25 @@
 {
-  "total_revenue": 14519.0,
-  "L_total_revenue": 14205.5,
-  "total_sales": 2184,
+  "total_revenue": 14602.0,
+  "L_total_revenue": 14175.25,
+  "total_sales": 2190,
   "L_total_sales": 2155,
-  "total_supplycost": 1094.67,
-  "L_total_supplycost": 847.46,
-  "total_profit": 13424.33,
-  "L_total_profit": 13358.04,
-  "revenue_scale": 2.21,
-  "sales_scale": 1.35,
-  "supplycost_scale": 29.17,
-  "profit_scale": 0.5,
+  "total_supplycost": 1124.6699999999998,
+  "L_total_supplycost": 1184.8400000000001,
+  "total_profit": 13477.33,
+  "L_total_profit": 12990.41,
+  "revenue_scale": 3.01,
+  "sales_scale": 1.62,
+  "supplycost_scale": -5.08,
+  "profit_scale": 3.75,
   "branch_revenue_details": {
-    "Downtown_revenue": 5684.0,
+    "Downtown_revenue": 5713.0,
     "Downtown_supplycost": 463.82,
-    "Riverside_revenue": 4394.25,
-    "Riverside_supplycost": 141.1,
-    "Uptown_revenue": 4440.75,
+    "Riverside_revenue": 4428.5,
+    "Riverside_supplycost": 171.1,
+    "Uptown_revenue": 4460.5,
     "Uptown_supplycost": 489.75
   },
   "daily_revenue": [
-    {
-      "date": "2025-12-01",
-      "revenue": {
-        "Downtown": 166.0,
-        "Riverside": 138.5,
-        "Uptown": 93.75
-      }
-    },
     {
       "date": "2025-12-02",
       "revenue": {
@@ -259,6 +251,14 @@
         "Riverside": 155.25,
         "Uptown": 197.0
       }
+    },
+    {
+      "date": "2025-12-31",
+      "revenue": {
+        "Downtown": 195.0,
+        "Riverside": 172.75,
+        "Uptown": 113.5
+      }
     }
   ],
   "this_month_supply_order": [
@@ -365,6 +365,23 @@
       ]
     },
     {
+      "material": "Flour",
+      "cost": 30.0,
+      "quantity": 20.0,
+      "unit": "kg",
+      "delivery_date": "2025-12-31",
+      "suppliers": [
+        {
+          "supplier_id": "SUP-005",
+          "supplier": "Golden Wheat Milling",
+          "cost": 30.0,
+          "quantity": 20.0,
+          "unit": "kg",
+          "delivery_date": "2025-12-31"
+        }
+      ]
+    },
+    {
       "material": "Napkins/Sleeves",
       "cost": 17.68,
       "quantity": 884.0,
@@ -416,5 +433,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-31T23:05:08.016823+00:00"
+  "generated_at": "2027-01-01T05:08:42.229984+00:00"
 }
